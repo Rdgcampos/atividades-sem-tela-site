@@ -52,6 +52,11 @@ header{position:sticky;top:0;z-index:10;background:rgba(255,253,247,.96);border-
 .btn.primary:hover{background:var(--turq-dark)}
 .btn.sun{background:var(--sun);color:#4a3800}
 .btn.secondary{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn.print{background:var(--coral);color:#fff}
+.btn.whats{background:#25d366;color:#06351b}
+.btns3{gap:10px}
+.btns3 .btn{flex:1 1 0;padding:12px 8px;font-size:.92rem;text-align:center}
+@media(max-width:560px){.btns3{flex-direction:column}.btns3 .btn{width:100%}}
 .trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:18px;color:var(--muted);font-size:.94rem;font-weight:600}
 .trust span::before{content:"✓ ";color:var(--turq);font-weight:900}
 /* seções */
@@ -369,7 +374,7 @@ footer a{display:inline-flex;align-items:center;min-height:36px}
   <div class="wrap">
     <div class="section-head">
       <p class="kicker">Comece hoje, sem pagar</p>
-      <h2>Amostra gratuita: 5 atividades para usar agora</h2>
+      <h2>Amostra gratuita: Atividades para usar agora</h2>
       <p class="lead">Mesmo que você não compre nada — hoje nem nunca —, queremos que você saia daqui com um bom material nas mãos. E não é só colorir: há atividades para as mãos, para os olhos e para a cabeça.</p>
     </div>
     <div class="grid2" style="align-items:start">
@@ -391,8 +396,10 @@ footer a{display:inline-flex;align-items:center;min-height:36px}
             <li><strong>Mais uma folha para colorir</strong> — para que a criança escolha a sua favorita</li>
           </ul>
           <p class="small">Traços limpos, em preto e branco, pensados para imprimir sem gastar muita tinta. Para papel A4 comum, em casa ou na papelaria.</p>
-          <div class="btns">
+          <div class="btns btns3">
             <a class="btn sun" href="https://drive.google.com/file/d/1bP62N9uTUPi4WRtjUUnWtHfdLyhRrZxy/view?usp=drivesdk">Abrir o PDF gratuito</a>
+            <a class="btn print" href="https://drive.google.com/uc?export=download&id=1bP62N9uTUPi4WRtjUUnWtHfdLyhRrZxy">Imprimir</a>
+            <a class="btn whats" href="https://wa.me/?text=Olha%20esse%20site%20com%20atividades%20para%20imprimir%20para%20crian%C3%A7as%20de%203%20a%207%20anos%2C%20com%20amostra%20gratuita%3A%20https%3A//atividadessemtela.com.br/" target="_blank" rel="noopener">Compartilhar no WhatsApp</a>
           </div>
           <p class="small">Sem cadastro, sem cartão, sem pegadinha. Se gostar, indique para outra mãe.</p>
         </div>
@@ -453,35 +460,6 @@ footer a{display:inline-flex;align-items:center;min-height:36px}
   </div>
 </section>
 
-<!-- PRODUTOS -->
-<section id="produtos" class="band">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="kicker">Em preparação</p>
-      <h2>Produtos que vêm aí</h2>
-      <p class="lead">Estamos preparando um kit completo com calma, ouvindo as mães primeiro. Ainda não vendemos nada nesta página: quando o kit estiver pronto, você saberá pelo Facebook.</p>
-    </div>
-    <div class="grid3">
-      <div class="card">
-        <span class="badge">Em breve</span>
-        <h3>Kit completo para imprimir</h3>
-        <p>Um conjunto maior de atividades variadas — colorir, ligar os pontos, labirintos, contagem, lógica e desenho livre — organizado por idade, para você ter sempre uma folha nova na gaveta.</p>
-      </div>
-      <div class="card">
-        <span class="badge">Em breve</span>
-        <h3>Mais amostras gratuitas</h3>
-        <p>A amostra gratuita vai crescer: novas folhas gratuitas ao longo do tempo, para que quem não pode ou não quer comprar continue tendo acesso a material de qualidade.</p>
-      </div>
-      <div class="card">
-        <span class="badge">Você decide</span>
-        <h3>Conte o que você precisa</h3>
-        <p>De que tema o seu filho mais gosta? Para qual idade ainda falta material? A sua resposta ajuda a montar o kit certo. Conte para nós no Facebook.</p>
-        <div class="btns"><a class="btn secondary" href="https://www.facebook.com/atividadessemtela">Dar minha opinião</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- FAQ -->
 <section id="faq">
   <div class="wrap">
@@ -517,16 +495,46 @@ footer a{display:inline-flex;align-items:center;min-height:36px}
     </div>
   </div>
 </section>
+<!-- PRODUTOS -->
+<section id="produtos" class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="kicker">Em preparação</p>
+      <h2>Produtos que vêm aí</h2>
+      <p class="lead">Estamos preparando um kit completo com calma, ouvindo as mães primeiro. Ainda não vendemos nada nesta página: quando o kit estiver pronto, você saberá pelo Facebook.</p>
+    </div>
+    <div class="grid3">
+      <div class="card">
+        <span class="badge">Em breve</span>
+        <h3>Kit completo para imprimir</h3>
+        <p>Um conjunto maior de atividades variadas — colorir, ligar os pontos, labirintos, contagem, lógica e desenho livre — organizado por idade, para você ter sempre uma folha nova na gaveta.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Em breve</span>
+        <h3>Mais amostras gratuitas</h3>
+        <p>A amostra gratuita vai crescer: novas folhas gratuitas ao longo do tempo, para que quem não pode ou não quer comprar continue tendo acesso a material de qualidade.</p>
+      </div>
+      <div class="card">
+        <span class="badge">Você decide</span>
+        <h3>Conte o que você precisa</h3>
+        <p>De que tema o seu filho mais gosta? Para qual idade ainda falta material? A sua resposta ajuda a montar o kit certo. Conte para nós no Facebook.</p>
+        <div class="btns"><a class="btn secondary" href="https://www.facebook.com/atividadessemtela">Dar minha opinião</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
   <div class="wrap cols">
     <div>
       <p><strong style="color:var(--ink)">Atividades Sem Tela</strong><br>Atividades para imprimir e ajudar as crianças a passar menos tempo diante das telas — sem culpa e sem complicação.</p>
+      <p><strong style="color:var(--ink)">Apoie essa ideia</strong><br><span class="small">Se este material ajudou a sua família, em breve haverá aqui um QR Pix para quem quiser apoiar o projeto com qualquer valor. Sem obrigação nenhuma.</span></p>
     </div>
     <div>
       <p><strong style="color:var(--ink)">Navegação</strong></p>
-      <p><a href="#estudos">Estudos e fontes</a><br><a href="#idades">Guia por idade</a><br><a href="#jogos">Jogos de tabuleiro</a><br><a href="#amostra">Amostra gratuita</a><br><a href="#plano">Plano de 7 dias</a><br><a href="#faq">Perguntas frequentes</a></p>
+      <p><a href="#estudos">Estudos e fontes</a><br><a href="#idades">Guia por idade</a><br><a href="#jogos">Jogos de tabuleiro</a><br><a href="#amostra">Amostra gratuita</a><br><a href="#plano">Plano de 7 dias</a><br><a href="#faq">Perguntas frequentes</a><br><a href="/privacidade.html">Privacidade</a></p>
     </div>
     <div>
       <p><strong style="color:var(--ink)">Fontes principais</strong></p>
