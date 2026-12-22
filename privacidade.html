@@ -5,25 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cloud.umami.is; connect-src 'self' https://cloud.umami.is https://*.umami.is; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src https://gateway.umami.is; img-src 'self' data:; style-src 'self'; font-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<link rel="stylesheet" href="/assets/privacidade.css">
 
-<meta name="description" content="Política de privacidade do site Atividades Sem Tela: um site estático, sem cadastro, sem coleta de dados pessoais e com estatísticas de visita anônimas, sem cookies.">
+<meta name="description" content="Política de privacidade do site Atividades Sem Tela: um site estático, sem cadastro e sem formulários, com estatísticas de visita agregadas e sem cookies.">
 <link rel="icon" href="/favicon-round-v2.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/favicon-round-v2.svg">
 <title>Privacidade — Atividades Sem Tela</title>
-<style>
-:root{--turq:#078794;--turq-dark:#056b76;--ink:#17323a;--muted:#526d76;--bg:#fffdf7;--line:#dcebee}
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-.wrap{max-width:760px;margin:0 auto;padding:36px 20px 56px}
-h1{font-size:clamp(1.7rem,4.5vw,2.4rem);line-height:1.15;margin:0 0 .4em}
-h2{font-size:1.2rem;margin:1.6em 0 .4em}
-p,li{color:var(--ink)}
-.small{font-size:.92rem;color:var(--muted)}
-a{color:var(--turq-dark);font-weight:650}
-.back{display:inline-flex;align-items:center;min-height:44px}
-</style>
-<script defer src="https://cloud.umami.is/script.js" data-website-id="fa998603-198c-4e22-9a9c-3ec717ebbdd7" data-domains="atividadessemtela.com.br" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
+<script defer src="/assets/umami.js" data-website-id="fa998603-198c-4e22-9a9c-3ec717ebbdd7" data-domains="atividadessemtela.com.br" data-exclude-search="true" data-exclude-hash="true" data-do-not-track="true"></script>
 </head>
 <body>
 <main class="wrap">
@@ -31,7 +20,7 @@ a{color:var(--turq-dark);font-weight:650}
 <h1>Privacidade</h1>
 <p class="small">Última atualização: dezembro de 2026.</p>
 
-<p>O <strong>Atividades Sem Tela</strong> é um site simples e estático, feito para divulgar atividades infantis para imprimir. A gente leva a sua privacidade a sério — e a melhor forma de proteger os seus dados é <strong>não coletar nenhum dado pessoal</strong>.</p>
+<p>O <strong>Atividades Sem Tela</strong> é um site simples e estático, feito para divulgar atividades infantis para imprimir. A gente leva a sua privacidade a sério — e a melhor forma de proteger os seus dados é <strong>pedir o mínimo possível</strong>: este site não pede cadastro nem dados de contato.</p>
 
 <h2>O que este site não faz</h2>
 <ul>
@@ -41,8 +30,11 @@ a{color:var(--turq-dark);font-weight:650}
 <li>Não vendemos nada nesta página ainda e não processamos pagamentos.</li>
 </ul>
 
+<h2>Hospedagem (GitHub Pages)</h2>
+<p>Este site é hospedado no <strong>GitHub Pages</strong> (GitHub, Inc.). Como em qualquer site, ao abrir uma página o seu navegador envia ao servidor dados técnicos da conexão — endereço IP, tipo de navegador e aparelho, página pedida, data e hora — que o GitHub pode registrar nos registros operacionais dele, conforme a política de privacidade do GitHub. Nós não temos acesso a registros que identifiquem você.</p>
+
 <h2>Estatísticas de visita (Umami)</h2>
-<p>Para saber se o site está ajudando as famílias, usamos o <strong>Umami</strong>, uma ferramenta de estatísticas que funciona <strong>sem cookies</strong> e sem identificar pessoas. Ela conta, de forma agregada e anônima: quantas visitas o site recebe, quais páginas são abertas, de onde a visita veio (por exemplo, do Facebook ou de uma busca), o tipo de aparelho e navegador, o país ou região aproximados, quanto tempo a visita dura e quantos cliques os botões principais recebem (amostra gratuita, imprimir, compartilhar no WhatsApp e Facebook).</p>
+<p>Para saber se o site está ajudando as famílias, usamos o <strong>Umami</strong>, uma ferramenta de estatísticas que funciona <strong>sem cookies</strong> e sem identificar pessoas. Ela registra, de forma agregada: páginas abertas, de onde a visita veio (por exemplo, do Facebook ou de uma busca), tipo de aparelho, navegador e sistema, país ou região aproximados, idioma, tamanho de tela, duração da visita e cliques nos botões principais (livros gratuitos, Facebook e compartilhar no WhatsApp). O endereço IP é processado para estimar a região e montar a sessão anônima descrita abaixo.</p>
 <p>Para contar visitas sem cookies, o Umami cria uma sessão anônima a partir de um código embaralhado (hash) do endereço IP e do navegador, com uma chave que muda regularmente. O endereço IP é processado nesse cálculo, mas não fica guardado no registro de estatísticas; como em qualquer serviço na internet, ele pode existir nos registros operacionais do fornecedor. Não recebemos nome, e-mail, telefone nem qualquer dado que identifique você ou a sua criança, e não vendemos nem compartilhamos essas estatísticas. Se o seu navegador estiver com o sinal &ldquo;não rastrear&rdquo; (Do Not Track) ativado, a visita não é contada. No plano gratuito que usamos, as estatísticas ficam guardadas por até 6 meses.</p>
 
 <h2>Links para outros sites</h2>
@@ -50,7 +42,7 @@ a{color:var(--turq-dark);font-weight:650}
 
 
 <h2>Crianças</h2>
-<p>O conteúdo é feito para mães, pais e responsáveis imprimirem para as crianças. Não coletamos dados pessoais de crianças nem de adultos.</p>
+<p>O conteúdo é feito para mães, pais e responsáveis imprimirem para as crianças. Não pedimos dados pessoais de crianças nem de adultos; os únicos dados técnicos são os descritos acima (hospedagem e estatísticas agregadas).</p>
 
 <h2>Contato</h2>
 <p>Se tiver qualquer dúvida sobre privacidade, fale conosco pela nossa página no Facebook: <a href="https://www.facebook.com/atividadessemtela">facebook.com/atividadessemtela</a>.</p>
